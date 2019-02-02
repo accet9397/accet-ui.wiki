@@ -7,6 +7,7 @@
 ## Tools
 - Github
 - Jenkins
+- Visual Studio Code
 
 # Getting Started with Development
 - Download and install Node.js and npm
