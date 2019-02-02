@@ -2,7 +2,7 @@
 ## Development
 - [Node.js](https://nodejs.org) 10.15.1 LTS
 - [npm](https://npmjs.com) 6.7.0
-- [Angular](https://angular.io) 7.2.3
+- [Angular](https://angular.io) 7.2.0
 - Angular CLI 7.3.0
 ## Tools
 - Github
