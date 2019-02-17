@@ -6,9 +6,13 @@
 - Angular CLI 7.3.0
 ## Tools
 - Visual Studio Code
-- Github
+- [Github](https://github.com/accet9397/accet-ui.git)
 - [Travis-ci](https://travis-ci.org/accet9397/accet-ui)
 - [Sonarcloud](https://sonarcloud.io/dashboard?id=accet9397_accet-ui)
+## Firebase deployments
+- Dev: Project, URL
+- Stage: Project, URL
+- Prod: Project, URL
 
 # Getting Started with Development
 - Download and install Node.js and npm
