@@ -11,8 +11,8 @@
 - [Sonarcloud](https://sonarcloud.io/dashboard?id=accet9397_accet-ui)
 ## Firebase deployments
 - Dev: [accet97-dev](https://console.firebase.google.com/project/accet97-dev/overview), [URL](https://accet97-dev.firebaseapp.com)
-- Stage: [accet97-stage](https://console.firebase.google.com/project/accet97-stage/overview), [URL](https://accet97-dev.firebaseapp.com)
-- Prod: [accet97](https://console.firebase.google.com/project/accet97/overview), [URL](https://accet97-dev.firebaseapp.com)
+- Stage: [accet97-stage](https://console.firebase.google.com/project/accet97-stage/overview), [URL](https://accet97-stage.firebaseapp.com)
+- Prod: [accet97](https://console.firebase.google.com/project/accet97/overview), [URL](https://accet97.firebaseapp.com)
 
 # Getting Started with Development
 - Download and install Node.js and npm
