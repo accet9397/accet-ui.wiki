@@ -5,9 +5,10 @@
 - [Angular](https://angular.io) 7.2.0
 - Angular CLI 7.3.0
 ## Tools
-- Github
-- Jenkins
 - Visual Studio Code
+- Github
+- [Travis-ci](https://travis-ci.org/accet9397/accet-ui)
+- [Sonarcloud](https://sonarcloud.io/dashboard?id=accet9397_accet-ui)
 
 # Getting Started with Development
 - Download and install Node.js and npm
